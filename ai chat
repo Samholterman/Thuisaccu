@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thuisaccu</title>
+    <meta name="description" content="Welkom bij Thuisaccu — info en contact." />
+    <meta name="robots" content="index,follow" />
+  </head>
+  <body style="font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:0;">
+    <header style="background:#0b1220; color:#fff; padding:24px 16px;">
+      <h1 style="margin:0; font-size:24px;">Thuisaccu</h1>
+      <p style="margin:8px 0 0;">Welkom! Dit is de startpagina van je site.</p>
+    </header>
+
+    <main style="max-width:900px; margin:0 auto; padding:32px 16px;">
+      <h2 style="margin-top:0;">Wat staat hier?</h2>
+      <p>Later vervangen we dit door je echte content (bijv. thuisaccu’s, diensten, contactformulier, enz.).</p>
+      <a href="#" style="display:inline-block; margin-top:12px; background:#2563eb; color:#fff; padding:12px 18px; border-radius:10px; text-decoration:none;">
+        Neem contact op
+      </a>
+    </main>
+
+    <footer style="background:#f3f4f6; padding:20px 16px; text-align:center; color:#374151;">
+      © <span id="y"></span> Thuisaccu
+    </footer>
+
+    <script>
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
